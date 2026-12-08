@@ -7,7 +7,7 @@ Official web portal and Content Management System (CMS) for **Gurukul Bidhya Sad
 ## 🛠️ Technology Stack
 
 - **Backend**: Python 3.12, Django 5.2
-- **Database**: MySQL 8.x (Primary, production-ready RDBMS) with automatic SQLite fallback
+- **Database**: MySQL 8.x (Primary RDBMS)
 - **Driver**: PyMySQL (Pure Python MySQL client) + cryptography
 - **Frontend**: Semantic HTML5, Custom Institutional CSS3 (Zero external JS frameworks, fully functional with or without JavaScript)
 - **Content Management**: Django Admin with Singleton School Information Control
@@ -64,7 +64,7 @@ sudo mysql < setup_mysql.sql
 - **Username**: `gurukul_user`
 - **Password**: `gurukul123`
 
-> **Note**: You can override credentials using environment variables: `DB_NAME`, `DB_USER`, `DB_PASSWORD`, `DB_HOST`, `DB_PORT`. To run with SQLite instead, set `USE_SQLITE=1`.
+> **Note**: You can override credentials using environment variables: `DB_NAME`, `DB_USER`, `DB_PASSWORD`, `DB_HOST`, `DB_PORT`.
 
 ### 3. Run Migrations & Seed Initial Data
 
